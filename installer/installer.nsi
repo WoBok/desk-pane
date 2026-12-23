@@ -2,7 +2,7 @@
 !include "MUI2.nsh"
 
 !ifndef VERSION
-  !define VERSION "1.7.0"
+  !define VERSION "1.0.0"
 !endif
 
 Name "Desk Pane ${VERSION}"
