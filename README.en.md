@@ -17,7 +17,7 @@ Desk Pane is a desktop browser for Windows 11. It displays an online page or loc
 
 ## Installation
 
-Download `Desk-Pane-Setup-1.0.0.exe` from Releases, then double-click and follow the installer.
+Download the latest `Desk-Pane-Setup-*.exe` from Releases, then double-click and follow the installer.
 
 Requirements: Windows 11 with WebView2 Runtime (preinstalled).
 
