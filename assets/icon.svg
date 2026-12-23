@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" role="img" aria-labelledby="name-09">
+  <title id="name-09">Desk Pane · 09 半透明叠窗</title>
+  <defs>
+    <linearGradient id="blue-09" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#65B9FF"/>
+      <stop offset="1" stop-color="#3893F8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#blue-09)" d="M44 0H84C99.4 0 107.1 0 113 3C118.2 5.65 122.35 9.8 125 15C128 20.9 128 28.6 128 44V84C128 99.4 128 107.1 125 113C122.35 118.2 118.2 122.35 113 125C107.1 128 99.4 128 84 128H44C28.6 128 20.9 128 15 125C9.8 122.35 5.65 118.2 3 113C0 107.1 0 99.4 0 84V44C0 28.6 0 20.9 3 15C5.65 9.8 9.8 5.65 15 3C20.9 0 28.6 0 44 0Z"/>
+  <g fill="#FFFFFF">
+    <path opacity="0.7" d="M20 34Q20 29 25 30L58 39Q64 40.6 67 47L77 97L65 100L25 89Q20 87.5 20 82Z"/>
+    <path d="M59 55Q59 49 65 46L102 29Q108 26.5 108 33V81Q108 86 103 88L66 101Q59 103.5 59 97Z"/>
+  </g>
+</svg>

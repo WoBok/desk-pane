@@ -1,0 +1,9 @@
+build/
+dist/
+sdk/
+*.o
+*.exe
+*.zip
+*.dll
+.DS_Store
+Thumbs.db
